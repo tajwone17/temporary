@@ -1,0 +1,391 @@
+[
+  {
+    "cid": "CSE-06131111",
+    "cidAlt": "CSE 06131111",
+    "name": "Discrete Mathematics",
+    "credit": "3",
+    "semester": "1",
+    "grade": "A",
+
+    "cg": 3.75
+  },
+  {
+    "cid": "CSE-06131113",
+    "cidAlt": "CSE 06131113",
+    "name": "Structured Programming Language",
+    "credit": "3",
+    "semester": "1",
+    "grade": "A",
+
+    "cg": 3.75
+  },
+  {
+    "cid": "CSE-06131114",
+    "cidAlt": "CSE 06131114",
+    "name": "Structured Programming Language Lab",
+    "credit": "1.5",
+    "semester": "1",
+    "grade": "D",
+
+    "cg": 2.0
+  },
+  {
+    "cid": "CSE-06131115",
+    "cidAlt": "CSE 06131115",
+    "name": "Basic Electrical Engineering",
+    "credit": "3",
+    "semester": "1",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06131116",
+    "cidAlt": "CSE 06131116",
+    "name": "Basic Electrical Engineering Lab",
+    "credit": "1.5",
+    "semester": "1",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "MAT-05411101",
+    "cidAlt": "MAT 05411101",
+    "name": "Calculus",
+    "credit": "3",
+    "semester": "1",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "SSW-03141101",
+    "cidAlt": "SSW 03141101",
+    "name": "History of the Emergence of Bangladesh",
+    "credit": "3",
+    "semester": "1",
+    "grade": "A-",
+
+    "cg": 3.5
+  },
+  {
+    "cid": "CSE-06131211",
+    "cidAlt": "CSE 06131211",
+    "name": "Data Structures and Algorithms",
+    "credit": "3",
+    "semester": "2",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06131212",
+    "cidAlt": "CSE 06131212",
+    "name": "Data Structures and Algorithms Lab",
+    "credit": "1.5",
+    "semester": "2",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06131213",
+    "cidAlt": "CSE 06131213",
+    "name": "Electronic Devices and Circuits",
+    "credit": "3",
+    "semester": "2",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06131214",
+    "cidAlt": "CSE 06131214",
+    "name": "Electronic Devices and Circuits Lab",
+    "credit": "1.5",
+    "semester": "2",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "MAT-05411203",
+    "cidAlt": "MAT 05411203",
+    "name": "Linear Algebra ",
+    "credit": "3",
+    "semester": "2",
+    "grade": "A-",
+
+    "cg": 3.5
+  },
+  {
+    "cid": "PHY-05331201",
+    "cidAlt": "PHY 05331201",
+    "name": "Fundamentals of Physics",
+    "credit": "3",
+    "semester": "2",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "ENG-02321201",
+    "cidAlt": "ENG 02321201",
+    "name": "Advanced Functional English",
+    "credit": "3",
+    "semester": "2",
+    "grade": "A",
+
+    "cg": 3.75
+  },
+  {
+    "cid": "SSW-03141202",
+    "cidAlt": "SSW 03141202",
+    "name": "Bangladesh Studies",
+    "credit": "3",
+    "semester": "2",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06132111",
+    "cidAlt": "CSE 06132111",
+    "name": "Object Oriented Programming Language",
+    "credit": "3",
+    "semester": "3",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06132112",
+    "cidAlt": "CSE 06132112",
+    "name": "Object Oriented Programming Language Lab",
+    "credit": "1.5",
+    "semester": "3",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06132113",
+    "cidAlt": "CSE 06132113",
+    "name": "Algorithm Design and Analysis",
+    "credit": "3",
+    "semester": "3",
+    "grade": "A",
+
+    "cg": 3.75
+  },
+  {
+    "cid": "CSE-06132114",
+    "cidAlt": "CSE 06132114",
+    "name": "Algorithm Design and Analysis Lab",
+    "credit": "1.5",
+    "semester": "3",
+    "grade": "B",
+
+    "cg": 3.0
+  },
+  {
+    "cid": "CSE-06132115",
+    "cidAlt": "CSE 06132115",
+    "name": "Digital Logic Design",
+    "credit": "3",
+    "semester": "3",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06132116",
+    "cidAlt": "CSE 06132116",
+    "name": "Digital Logic Design Lab",
+    "credit": "1.5",
+    "semester": "3",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "STA-05422101",
+    "cidAlt": "STA 05422101",
+    "name": "Basic Statistics and Probability",
+    "credit": "3",
+    "semester": "3",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "BUS-04112101",
+    "cidAlt": "BUS 04112101",
+    "name": "Principles of Accounting",
+    "credit": "3",
+    "semester": "3",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06132211",
+    "cidAlt": "CSE 06132211",
+    "name": "Introduction to Database Systems",
+    "credit": "3",
+    "semester": "4",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06132212",
+    "cidAlt": "CSE 06132212",
+    "name": "Introduction to Database Systems Lab",
+    "credit": "1.5",
+    "semester": "4",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06132215",
+    "cidAlt": "CSE 06132215",
+    "name": "Theory of Computation",
+    "credit": "3",
+    "semester": "4",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06132217",
+    "cidAlt": "CSE 06132217",
+    "name": "Numerical Analysis",
+    "credit": "3",
+    "semester": "4",
+    "grade": "A-",
+
+    "cg": 3.5
+  },
+  {
+    "cid": "CSE-06132218",
+    "cidAlt": "CSE 06132218",
+    "name": "Numerical Analysis Lab",
+    "credit": "1.5",
+    "semester": "4",
+    "grade": "D",
+
+    "cg": 2.0
+  },
+  {
+    "cid": "CSE-06132220",
+    "cidAlt": "CSE 06132220",
+    "name": "Project Work I",
+    "credit": "1.5",
+    "semester": "4",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "MAT-05412205",
+    "cidAlt": "MAT 05412205",
+    "name": "Complex Variables, Laplace Transform and Fourier Series",
+    "credit": "3",
+    "semester": "4",
+    "grade": "A-",
+
+    "cg": 3.5
+  },
+  {
+    "cid": "CSE-06133111",
+    "cidAlt": "CSE 06133111",
+    "name": "Computer Networks",
+    "credit": "3",
+    "semester": "5",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06133112",
+    "cidAlt": "CSE 06133112",
+    "name": "Computer Networks Lab",
+    "credit": "1.5",
+    "semester": "5",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06133113",
+    "cidAlt": "CSE 06133113",
+    "name": "Software Engineering and Design Patterns",
+    "credit": "3",
+    "semester": "5",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06133114",
+    "cidAlt": "CSE 06133114",
+    "name": "Software Engineering and Design Patterns Lab",
+    "credit": "1.5",
+    "semester": "5",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06133115",
+    "cidAlt": "CSE 06133115",
+    "name": "Artificial Intelligence",
+    "credit": "3",
+    "semester": "5",
+   "grade": "B",
+    "cg": 3.0
+  },
+  {
+    "cid": "CSE-06133116",
+    "cidAlt": "CSE 06133116",
+    "name": "Artificial Intelligence Lab",
+    "credit": "1.5",
+    "semester": "5",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06133117",
+    "cidAlt": "CSE 06133117",
+    "name": "Microprocessor and Interfacing",
+    "credit": "3",
+    "semester": "5",
+    "grade": "B",
+
+    "cg": 3.0
+  },
+  {
+    "cid": "CSE-06133118",
+    "cidAlt": "CSE 06133118",
+    "name": "Microprocessor and Interfacing Lab",
+    "credit": "1.5",
+    "semester": "5",
+    "grade": "A+",
+
+    "cg": 4.0
+  },
+  {
+    "cid": "CSE-06133119",
+    "cidAlt": "CSE 06133119",
+    "name": "Data Communication",
+    "credit": "3",
+    "semester": "5",
+    "grade": "A",
+
+    "cg": 3.75
+  }
+]

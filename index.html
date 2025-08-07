@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Results</title>
+    <style>
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin: 20px 0;
+      }
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 8px;
+      }
+      th {
+        background-color: #f2f2f2;
+      }
+      h1 {
+        text-align: center;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Academic Results of Tajwone Chowdhury</h1>
+    <div id="content"></div>
+  </body>
+  <script>
+    fetch("result.json")
+      .then((response) => response.json())
+      .then((data) => {
+        let html = "";
+        let currentSemester = "";
+        let semesterCredits = 0;
+        let semesterPoints = 0;
+
+        data.forEach((course, index) => {
+          if (course.semester !== currentSemester) {
+            if (currentSemester !== "") {
+              const cgpa =
+                semesterCredits > 0
+                  ? (semesterPoints / semesterCredits).toFixed(2)
+                  : "0.00";
+              html += `</table>
+                      <p><strong>Semester ${currentSemester} CGPA: ${cgpa}</strong></p><br>`;
+            }
+
+            currentSemester = course.semester;
+            semesterCredits = 0;
+            semesterPoints = 0;
+
+            html += `<h2>Semester ${currentSemester}</h2>`;
+            html += `<table>
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Course Name</th>
+                        <th>Credits</th>
+                        <th>Grade</th>
+                        <th>Grade Points</th>
+                    </tr>`;
+          }
+
+          const credits = parseFloat(course.credit);
+          const gradePoints = course.cg || 0;
+          semesterCredits += credits;
+          semesterPoints += credits * gradePoints;
+
+          html += `<tr>
+                <td>${course.cid}</td>
+                <td>${course.name}</td>
+                <td>${course.credit}</td>
+                <td>${course.grade || "N/A"}</td>
+                <td>${course.cg}</td>
+            </tr>`;
+
+          if (index === data.length - 1) {
+            const cgpa =
+              semesterCredits > 0
+                ? (semesterPoints / semesterCredits).toFixed(2)
+                : "0.00";
+            html += `</table>
+                    <p><strong>Semester ${currentSemester} CGPA: ${cgpa}</strong></p>`;
+          }
+        });
+
+        document.getElementById("content").innerHTML = html;
+      });
+  </script>
+</html>
